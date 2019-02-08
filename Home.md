@@ -29,6 +29,8 @@ BedwarsAPI api = this.getServer().getServicesManager().load(BedwarsAPI.class);
 
 ```
 
+## JAVADOC: https://down.mtorus.cz/javadoc/apidocs/
+
 ## Events
 
 #### BedwarsGameEndEvent - called when game ends
