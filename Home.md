@@ -24,7 +24,7 @@
 import misat11.bw.api.BedwarsAPI;
 
 ...
-BedwarsAPI api = this.getServer().getServicesManager().load(BedwarsAPI.class);
+BedwarsAPI api = BedwarsAPI.getInstance();
 ...
 
 ```
