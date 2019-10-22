@@ -1,5 +1,5 @@
 ## Language system
-Out language system is not that hard. All languages comes from [Crowdin](https://crowdin.com/project/screamingbedwars). If you want to have your language added, make sure to contribute. :)
+Our language system is not that hard. All languages comes from [Crowdin](https://crowdin.com/project/screamingbedwars). If you want to have your language added, make sure to contribute. :)
 
 ## Custom language
 
