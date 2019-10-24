@@ -11,7 +11,7 @@
 
 <dependencies>
   <dependency>
-    <groupId>com.screamingsandals.bedwars</groupId>
+    <groupId>org.screamingsandals.bedwars</groupId>
     <artifactId>BedWars-API</artifactId>
     <version><!-- Bedwars version here --></version>
     <scope>provided</scope>
@@ -21,7 +21,7 @@
 
 ## Hooking into API
 ```java
-import com.screamingsandals.bedwars.api.BedwarsAPI;
+import org.screamingsandals.bedwars.api.BedwarsAPI;
 
 ...
 BedwarsAPI api = BedwarsAPI.getInstance();
