@@ -29,4 +29,4 @@ BedwarsAPI api = BedwarsAPI.getInstance();
 
 ```
 
-## JAVADOC: https://docs.mtorus.cz/bedwars
+## JAVADOC: https://docs.screamingsandals.org/bedwars/apidocs/
