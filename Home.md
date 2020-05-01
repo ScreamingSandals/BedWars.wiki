@@ -4,8 +4,8 @@
 ```xml
 <repositories>
   <repository>
-    <id>mtorus-repo</id>
-    <url>https://jenkins.mtorus.cz/plugin/repository/everything/</url>
+    <id>screaming-repo</id>
+    <url>https://repo.screamingsandals.org/</url>
   </repository>
 </repositories>
 
