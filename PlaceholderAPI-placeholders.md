@@ -5,6 +5,7 @@ This plugin adds new placeholders to PlaceholderAPI! All placeholders are player
 * %bedwars_current_game%
 * %bedwars_current_game_players%
 * %bedwars_current_game_minplayers%
+* %bedwars_current_game_time%
 * %bedwars_current_game_world%
 * %bedwars_current_game_state%
 * %bedwars_current_available_teams%
