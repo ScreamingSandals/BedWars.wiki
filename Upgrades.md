@@ -14,14 +14,9 @@ This is how it should look in you shop.yml file:
       shop-name: "Bronze upgrade of the team %team%"
       notify-team: true
   stack:
-    ==: org.bukkit.inventory.ItemStack
-    v: 1519
     type: DIAMOND_BLOCK
     amount: 1
-    meta:
-      ==: ItemMeta
-      meta-type: UNSPECIFIC
-      display-name: "Bronze upgrade of the team %team%"
+    display-name: "Bronze upgrade of the team %team%"
 ```
 
 Let's get into it.
