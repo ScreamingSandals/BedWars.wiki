@@ -1,3 +1,5 @@
+**See documentation: https://docs.screamingsandals.org/BedWars/**
+
 ## Language system
 Our language system is not that hard. All languages comes from [Weblate](https://weblate.screamingsandals.org/projects/bedwars/). If you want to have your language added, make sure to contribute. :)
 
